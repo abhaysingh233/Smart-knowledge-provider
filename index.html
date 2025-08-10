@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Knowledge Provider</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="darkmode.css" id="theme-style" />
+</head>
+<body>
+  <!-- 🔵 Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-left">📘 Smart Knowledge Provider</div>
+    <div class="nav-right">
+    <span id="userStatus">👤 Logged in as: <strong id="userEmail"></strong></span>
+
+      <button onclick="toggleTheme()">🌗 Toggle Mode</button>
+      <button onclick="logout()" id="logoutBtn" style="display: none;">🚪 Logout</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- 🔐 Login/Register -->
+    <div class="form-section" id="loginSection">
+      <h2>Login / Register</h2>
+      <input type="text" id="usernameInput" placeholder="Enter your name" />
+      <button onclick="login()">Login</button>
+    </div>
+
+    <!-- 📝 Add Article -->
+    <div class="form-section" id="addSection" style="display:none;">
+      <h2>Add Knowledge</h2>
+      <input type="text" id="title" placeholder="Title" />
+      <textarea id="content" placeholder="Content"></textarea>
+      <input type="text" id="tags" placeholder="Tags (comma separated)" />
+      <button onclick="addKnowledge()">Add Knowledge</button>
+    </div>
+
+    <!-- 🔍 Search Box -->
+    <div class="search-section" style="display:none;">
+      <input type="text" id="search" onkeyup="filterKnowledge()" placeholder="Search by title or tag..."/>
+    </div>
+
+    <!-- 📚 Knowledge List -->
+    <div class="list-section" style="display:none;">
+      <h2>Knowledge Library</h2>
+      <div id="knowledgeList" class="card-container"></div>
+      <div id="pagination" class="pagination"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

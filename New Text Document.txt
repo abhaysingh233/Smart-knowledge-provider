@@ -1,0 +1,11 @@
+The Smart Knowledge Provider is a web-based platform (built using HTML, CSS, JavaScript) that allows users to:
+
+Create, store, and search knowledge articles (locally using localStorage)
+
+Navigate through knowledge using a clean card-based UI
+
+Toggle between Dark Mode / Light Mode
+
+Search by title or tags
+
+View articles with pagination (5 per page)

@@ -1,0 +1,32 @@
+body {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+input, textarea {
+  background-color: #222;
+  color: #f0f0f0;
+  border: 1px solid #555;
+}
+
+.card {
+  background-color: #1e1e1e;
+  border-color: #1976d2;
+}
+
+.navbar {
+  background-color: #1f1f1f;
+}
+
+button {
+  background-color: #1976d2;
+}
+
+.pagination button {
+  background-color: #333;
+  color: white;
+}
+
+.pagination button.active {
+  background-color: #1976d2;
+}
